@@ -10,7 +10,8 @@ class Pagamento extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: CustomAppBar(titulo: "Pagamento"),
-      body: Column(
+      body: Center( child:  
+      Column(
         children: [
           Text("Pagamentos"),
           TextButton(onPressed: (){
@@ -21,6 +22,8 @@ class Pagamento extends StatelessWidget {
           }, child: Text("Ir até área de pagamentos por Cartão")),
         ],
       ),
-    );
+    )
+    )
+    ;
   }
 }

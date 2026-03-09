@@ -8,11 +8,12 @@ class Cartao extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: CustomAppBar(titulo: "Cartão"),
-      body: Column(
+      body: Center( child: Column(
         children: [
           Text("Cartão")
         ],
       ),
+    )
     );
   }
 }

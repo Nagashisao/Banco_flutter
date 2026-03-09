@@ -8,9 +8,11 @@ class Pix extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: CustomAppBar(titulo: "Pix"),
-      body: Column(
+      body: Center(
+        child: Column(
         children: [Text("Pix")],
       ),
+    )
     );
   }
 }
